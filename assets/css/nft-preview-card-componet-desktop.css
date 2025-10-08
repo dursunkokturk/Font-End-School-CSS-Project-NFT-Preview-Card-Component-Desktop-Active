@@ -29,41 +29,19 @@ body {
   position: absolute;
   top: 24px;
   left: 0;
-  /* width: 100%; */
   height: auto;
   margin-inline: 24px;
 }
 
-/* .container .transparent { */
-/* display: flex; */
-/* justify-content: center;
-  align-items: center; */
-/* position: relative; */
-/* } */
+.container .photo .eye {
+  margin-inline: 150px;
+  margin-block: 130px;
+}
 
-/* .container .transparent .photo img { */
-/* border-radius: 5%; */
-/* } */
-
-/* .container .transparent .photo,
-.container .transparent .photo-transparent {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-} */
-
-/* .container .transparent img { */
-/* border: 1px solid white;
-  margin-inline: 24px;
-  margin-top: 24px;
-  margin-bottom: 24px;
-  position: absolute; */
-/* width: 100%;
-  height: 100%;
-  object-fit: cover;   */
-/* } */
+.container .photo .pointer {
+  margin-inline: 210px;
+  margin-block: 180px;
+}
 
 .container .writes {
   margin-top: 350px;
@@ -97,13 +75,20 @@ body {
 .container .footer {
   display: flex;
   flex-direction: row;
-  margin-top: 24px;
-  /* justify-content: flex-start;
-  align-items: center; */
+  align-items: center;
 }
 
 .container .footer .profile-photo {
+  padding-left: 0px;
+  margin-left: 25px;
+  margin-right: 60px;
+  margin-top: 24px;
+  width: 5px;
+}
+.container .footer .profile-photo img {
   border-radius: 50%;
+  width: 33px;
+  height: 33px;
 }
 
 .container .footer .write {
@@ -111,10 +96,10 @@ body {
   font-size: 16px;
   font-weight: 400;
   color: #8BACD9;
-  /* padding: 0px;
-  margin: 0px;
+  padding-left: 0px;
+  margin-left: 0px;
   align-items: center;
-  margin-top: 24px; */
+  margin-top: 15px;
 }
 
 .container .footer .write span {
